@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "用于 SeaWork-creative-video、SeaWork-creative-drama 或 seedance-25 已确定视频生成方案后，需要做生成前素材/参数/安全检查、失败分流和生成后验片的场景。不作为视频创作或工具调用的独立入口。"
+}
